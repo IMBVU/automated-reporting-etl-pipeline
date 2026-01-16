@@ -49,7 +49,10 @@ Open: `http://127.0.0.1:8050`
 
 ## Run order
 1. `etl/01_extract.py`
-2. `etl/02_transform.py`
-3. `etl/03_load_sqlite.py`
-4. `etl/04_generate_reports.py`
-5. `dash_app/app.py`
+3. `etl/02_transform.py`
+4. `etl/03_load_sqlite.py`
+5. `etl/04_generate_reports.py`
+6. `dash_app/app.py`
+
+   <img width="809" height="832" alt="Screenshot 2026-01-15 at 10 00 14 PM" src="https://github.com/user-attachments/assets/67dca518-f8cc-4ba2-940b-12ac25451509" />
+
